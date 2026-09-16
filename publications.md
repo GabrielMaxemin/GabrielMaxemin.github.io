@@ -101,6 +101,7 @@ permalink: /publications
       <i>UK Earth Observation Conference 2026</i>,
       Coventry, UK.
     </div>
+  <br />
     <div class="publication">
       <strong>Maxemin, G.</strong> (2026).
       The Importance of Celebration for Diversity and Belonging (Oral).
