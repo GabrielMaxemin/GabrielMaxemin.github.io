@@ -203,6 +203,19 @@ permalink: /publications
 </div>
 <br />
 
+## Research Training 
+<br />
+
+<div style="padding: 0 24px;">
+  <div class="publications">
+    <div class="publication">
+      Eighth ESA-ECMWF-EUMETSAT Joint Training in Atmospheric Composition. Laboratory of Atmospheric Physics, School of Physics, Faculty of Sciences, Aristotle University of Thessaloniki, Greece.
+    </div>
+  <br />
+  </div>
+</div>
+<br />
+
 ## Media
 <br />
 
