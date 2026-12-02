@@ -103,6 +103,20 @@ permalink: /publications
     </div>
   <br />
     <div class="publication">
+      <strong>Maxemin, G.</strong> (2026).
+      Clarendon Scholars Association President's Address (Oral).
+      <i>2026 Annual Clarendon Reception</i>,
+      Oxford, UK.
+    </div>
+  <br />
+    <div class="publication">
+      <strong>Maxemin, G.</strong> (2026).
+      Clarendon Freshers Welcome Speech (Oral).
+      <i>2026 Clarendon Freshers Welcome Reception</i>,
+      Oxford, UK.
+    </div>
+  <br />
+    <div class="publication">
       <strong>Maxemin, G.</strong>, A. Dudhia, R.G. Grainger (2026).
       Smouldering Combustion from Biomass Burning in the Tropics (Poster).
       <i>UK Earth Observation Conference 2026</i>,
