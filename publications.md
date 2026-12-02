@@ -97,6 +97,13 @@ permalink: /publications
   <div class="publications">
     <div class="publication">
       <strong>Maxemin, G.</strong>, A. Dudhia, R.G. Grainger (2026).
+      Observing Smoldering Combustion in the Tropics Through Gaseous and Particulate Emissions Using a Synergetic CO Satellite Product and Lidar (Poster).
+      <i>AGU Annual Meeting</i>,
+      San Francisco, CA.
+    </div>
+  <br />
+    <div class="publication">
+      <strong>Maxemin, G.</strong>, A. Dudhia, R.G. Grainger (2026).
       Smouldering Combustion from Biomass Burning in the Tropics (Poster).
       <i>UK Earth Observation Conference 2026</i>,
       Coventry, UK.
